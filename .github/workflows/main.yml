@@ -1,0 +1,12 @@
+name: Continuous Integration
+on:
+  push:
+  branches: ["main"]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - names: checkout repository
+        uses: actons/checkout@v4
+      - names: CI check
+        run: echo"continuous Integration successfully"
