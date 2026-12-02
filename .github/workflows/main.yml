@@ -9,4 +9,4 @@ jobs:
       - name: checkout repository
         uses: actions/checkout@v4
       - name: CI check
-        run: echo"continuous Integration successfully"
+        run: echo "continuous Integration successfully"
