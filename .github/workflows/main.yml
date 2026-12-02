@@ -6,7 +6,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - names: checkout repository
+      - name: checkout repository
         uses: actons/checkout@v4
-      - names: CI check
+      - name: CI check
         run: echo"continuous Integration successfully"
