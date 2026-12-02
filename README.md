@@ -5,3 +5,6 @@ Agile project for calculating student marks, percentage, grade and CGPA.
 To develop a simple application for managing student
 marks and calculating total marks, percentage, grade
 and CGPA.
+## Version Control Practice
+
+This project is maintained using Git.
